@@ -1,0 +1,64 @@
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney, Australia",
+            "imageUrl": "sydney.jpg",
+            "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+          },
+          {
+            "name": "Melbourne, Australia",
+            "imageUrl": "melbourne.jpg",
+            "description": "A cultural hub famous for its coffee, street art, and botanical gardens."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo, Japan",
+            "imageUrl": "tokyo.jpg",
+            "description": "A bustling metropolis blending ultra-modern neon-lit skyscrapers with historic temples."
+          },
+          {
+            "name": "Kyoto, Japan",
+            "imageUrl": "kyoto.jpg",
+            "description": "Famous for its classical Buddhist temples, as well as gardens, imperial palaces, Shinto shrines and traditional wooden houses."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "angkor_wat.jpg",
+        "description": "A massive temple complex in Cambodia and the largest religious monument in the world."
+      },
+      {
+        "id": 2,
+        "name": "Taj Mahal, India",
+        "imageUrl": "taj_mahal.jpg",
+        "description": "An immense mausoleum of white marble, built in Agra between 1631 and 1648 by order of the Mughal emperor Shah Jahan."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "bora_bora.jpg",
+        "description": "A small South Pacific island northwest of Tahiti, popular for its turquoise lagoon protected by a coral reef."
+      },
+      {
+        "id": 2,
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "copacabana.jpg",
+        "description": "Famous 4 km beach in Rio de Janeiro, known for its lively atmosphere and annual New Year's Eve fireworks."
+      }
+    ]
+  }
